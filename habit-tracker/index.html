@@ -55,7 +55,10 @@
   .progress .status{color:var(--dim);font-size:13px;margin:6px 0 0;max-width:62%}
   .bar{height:8px;background:#fff;border-radius:999px;margin-top:12px;overflow:hidden}
   .bar i{display:block;height:100%;width:33%;background:var(--sage);border-radius:999px}
-  .progress .plant{position:absolute;right:8px;bottom:4px;width:92px;height:92px}
+  .progress::before{content:"";position:absolute;width:138px;height:138px;border-radius:50% 50% 46% 54%;right:-28px;top:-22px;background:rgba(255,255,255,.42)}
+  .progress .plant{position:absolute;right:14px;bottom:6px;width:82px;height:auto;z-index:1}
+  .progress .pct{z-index:2}
+  .progress .eyebrow,.progress .count,.progress .status,.progress .bar{position:relative;z-index:1;max-width:calc(100% - 92px)}
   .pct{position:absolute;top:12px;right:12px;background:#fff;color:var(--accent);
     font-weight:700;font-size:12.5px;padding:4px 10px;border-radius:999px;box-shadow:var(--shadow)}
   .slot{display:flex;align-items:baseline;gap:8px;margin:20px 2px 10px}
@@ -149,16 +152,7 @@
           <p class="count">3 of 9 habits done</p>
           <p class="status">Good start — keep going, one small step at a time.</p>
           <div class="bar" aria-hidden="true"><i></i></div>
-          <svg viewBox="0 0 120 120" role="img" aria-label="Green plant in a pot" class="plant">
-<ellipse cx="60" cy="104" rx="34" ry="7" fill="#e8dfca"/>
-<path d="M38 78h44l-5 26a6 6 0 0 1-6 5H49a6 6 0 0 1-6-5z" fill="#c97b4a"/>
-<path d="M34 70h52a4 4 0 0 1 4 4v2a4 4 0 0 1-4 4H34a4 4 0 0 1-4-4v-2a4 4 0 0 1 4-4z" fill="#b45309"/>
-<path d="M60 72C60 52 58 38 50 24" stroke="#4c7a3f" stroke-width="5" fill="none" stroke-linecap="round"/>
-<path d="M60 72c0-18 4-30 14-42" stroke="#5d8f4e" stroke-width="5" fill="none" stroke-linecap="round"/>
-<path d="M52 34C38 36 28 28 26 14c14-2 24 6 26 20z" fill="#6da35c"/>
-<path d="M72 38c12-6 24-2 30 10-12 6-24 2-30-10z" fill="#5d8f4e"/>
-<path d="M60 30c-2-14 4-24 16-28 2 14-4 24-16 28z" fill="#8fce7a"/>
-</svg>
+          <svg class="plant" viewBox="0 0 120 150" role="img" aria-label="Plant in a pot"><path d="M60 104 C59 78 59 52 60 28" fill="none" stroke="#4e7d3a" stroke-width="3.5" stroke-linecap="round"/><path d="M60 78 C42 78 30 66 27 48 C45 50 57 60 60 78 Z" fill="#5d8f4e"/><path d="M60 70 C78 70 90 58 93 40 C75 42 63 52 60 70 Z" fill="#6fa855"/><path d="M60 56 C45 54 36 44 34 30 C48 32 57 41 60 56 Z" fill="#86bd63"/><path d="M60 48 C75 46 84 36 86 22 C72 24 63 33 60 48 Z" fill="#7ab35c"/><path d="M60 36 C53 26 53 14 60 4 C67 14 67 26 60 36 Z" fill="#8fbf5f"/><path d="M60 74 C48 70 42 62 41 52 M60 66 C72 62 78 54 79 44" fill="none" stroke="rgba(255,255,255,.4)" stroke-width="1.4" stroke-linecap="round"/><path d="M34 104 L86 104 L80 140 Q60 146 40 140 Z" fill="#e8dcc4"/><rect x="30" y="98" width="60" height="10" rx="4" fill="#d9c8a6"/><ellipse cx="60" cy="103" rx="24" ry="3.5" fill="#5d4128"/></svg>
         </div>
         <div class="slot"><b>☀️ Morning</b><span>2 of 3</span><span class="time">8 AM – 12 PM</span></div>
         <div class="habit"><span class="hic">🛏️</span><span><span class="ht">Make the bed</span><br /><span class="hc">Right after getting up</span></span><span class="tick done">✓</span></div>
