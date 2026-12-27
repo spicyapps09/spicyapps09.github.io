@@ -1,7 +1,7 @@
 {
-  "versionCode": 26,
-  "versionName": "4.3",
+  "versionCode": 27,
+  "versionName": "4.4",
   "downloadUrl": "https://spicyapps09.github.io/habit-tracker/",
   "websiteUrl": "https://spicyapps09.github.io/habit-tracker/",
-  "notes": "New design, profile avatar, automatic backup and true black dark mode."
+  "notes": "Update notifications, new design, avatar and automatic backup."
 }
